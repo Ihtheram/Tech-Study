@@ -1,5 +1,7 @@
 # Organized Infosys Playbook
           
+**[⇐ Interview Questions](./Interview-Questions.md)**
+
 ## Soft Skills/Non Technical			
 
 ### Tell me about yourself (VERY common - you should have a 2-3 sentence answer ready for this. (Where did you graduate? What did you study? What work have you done til now?)	

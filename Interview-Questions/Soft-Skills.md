@@ -1,25 +1,29 @@
+# Soft Skills
+
+**[⇐ Interview Questions](./Interview-Questions.md)**
+
 ## Story telling Techniques
 
 ### STAR
 The STAR technique is a structured approach to storytelling, particularly useful in interviews and professional settings. It stands for:
 
-**Situation**: Describe the context within which you performed a task or faced a challenge at work.
+* **Situation**: Describe the context within which you performed a task or faced a challenge at work.
 
-**Task**: Explain the actual task or challenge that was involved.
+* **Task**: Explain the actual task or challenge that was involved.
 
-**Action**: Detail the specific actions you took to address the task or challenge.
+* **Action**: Detail the specific actions you took to address the task or challenge.
 
-**Result**: Share the outcomes or results of your actions.
+* **Result**: Share the outcomes or results of your actions.
 
 Here’s how you can apply the STAR technique:
 
-**Situation**: Set the scene and give the necessary details of your example.
+* **Situation**: Set the scene and give the necessary details of your example.
 
-**Task**: Describe what your responsibility was in that situation.
+* **Task**: Describe what your responsibility was in that situation.
 
-**Action**: Explain the steps you took to address the task. 
+* **Action**: Explain the steps you took to address the task. 
 
-**Result**: Conclude with the outcome of your actions.
+* **Result**: Conclude with the outcome of your actions.
 
 This method helps you create structured, concise, and engaging responses that demonstrate your skills and abilities effectively123. It’s particularly helpful when answering behavioral interview questions that begin with prompts like “Tell me about a time when…” or “Give me an example of a time when you…”.
 

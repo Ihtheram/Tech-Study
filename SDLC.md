@@ -1,5 +1,7 @@
 # SDLC (Software Development Lifecycle):
 
+**[⇐ Tech Study](./README.md)**
+
 The Software Development Life Cycle (SDLC) encompasses all the phases involved in creating and maintaining software.
 
 ## SDLC Phases

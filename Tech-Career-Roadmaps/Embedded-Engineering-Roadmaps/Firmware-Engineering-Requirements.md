@@ -1,3 +1,7 @@
+# Firmware Engineering Requirements
+
+**[⇐ Embedded Engineering Roadmaps](./Embedded-Engineering-Roadmaps.md)**
+
 To excel as a firmware developer, you'll need a mix of **technical expertise, problem-solving abilities, and hardware-software integration skills**. Here are some essential skills to focus on:
 
 ### **Core Technical Skills**
